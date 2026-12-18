@@ -1,0 +1,13 @@
+
+<Resource
+    name="jdbc/TestDB"
+    auth="Container"
+    type="javax.sql.DataSource"
+    maxTotal="500"
+    maxIdle="30"
+    maxWaitMillis="10000"
+    username="YOUR_DB_USERNAME"
+    password="YOUR_DB_PASSWORD"
+    driverClassName="com.mysql.jdbc.Driver"
+    url="jdbc:mysql://YOUR_RDS_ENDPOINT:3306/studentapp?useUnicode=yes&amp;characterEncoding=utf8"
+/>
